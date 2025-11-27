@@ -17,6 +17,7 @@ namespace Dal.Services
             dbcontext = data;
         }
         public List<Cattegory> Get()
+
         {
             return dbcontext.Cattegories.ToList();
         }

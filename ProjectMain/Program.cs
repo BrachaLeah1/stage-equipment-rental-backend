@@ -30,7 +30,7 @@ public class Program
         builder.Services.AddCors(c => c.AddPolicy("AllowAll",
             option => option.AllowAnyOrigin().AllowAnyHeader().AllowAnyMethod()));
 
-        
+
         var app = builder.Build();
 
 

@@ -3,31 +3,51 @@ using BL.Models;
 using BL.Api;
 using Bl.Api;
 using Dal.Models;
+using System;
 using System.Collections.Generic;
+using System.Threading.Tasks;
 
 namespace ProjectMain.Controllers
 {
-   
     [ApiController]
     [Route("api/[controller]")]
     public class OrdersController : ControllerBase
     {
-        IBlOrders  order;
+        private readonly IBlOrders order;
+
         public OrdersController(Ibl manager)
         {
             order = manager.Orders;
         }
-        
+
         [HttpGet("getByIdCostumer/{id}")]
-        public List<BlOrder> Get(string id)
+        public IActionResult Get(string id)
         {
-            return order.GetByIdCustomer(id); 
+            try
+            {
+                List<BlOrder> orders = order.GetByIdCustomer(id);
+                return Ok(orders);
+            }
+            catch (Exception ex)
+            {
+                // Log the exception here if you have a logging mechanism
+                return StatusCode(500, $"Internal server error: {ex.Message}");
+            }
         }
 
         [HttpPost("Add")]
-        public void Create(List<BlOrder> o)
+        public IActionResult Create(List<BlOrder> o)
         {
-            order.Create(o);
+            try
+            {
+                order.Create(o);
+                return Ok();
+            }
+            catch (Exception ex)
+            {
+                // Log the exception here if you have a logging mechanism
+                return StatusCode(500, $"Internal server error: {ex.Message}");
+            }
         }
     }
 }

@@ -2,26 +2,34 @@
 using BL.Models;
 using BL.Api;
 using Bl.Api;
+using System;
+using System.Collections.Generic;
 
 namespace ProjectMain.Controllers
 {
-   
     [ApiController]
     [Route("api/[controller]")]
-    public class CattegoryController: ControllerBase
+    public class CattegoryController : ControllerBase
     {
-        IBlCattegory  cattegory;
+        private readonly IBlCattegory cattegory;
+
         public CattegoryController(Ibl manager)
         {
             cattegory = manager.Cattegory;
         }
-        
-        [HttpGet("getAll")]
-        public List<BlCattegory> Get()
-        {
-            return cattegory.Get(); 
-        }
 
-   
+        [HttpGet("getAll")]
+        public IActionResult Get()
+        {
+            try
+            {
+                List<BlCattegory> categories = cattegory.Get();
+                return Ok(categories);
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, $"Internal server error: {ex.Message}");
+            }
+        }
     }
 }

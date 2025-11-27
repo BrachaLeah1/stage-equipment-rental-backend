@@ -9,5 +9,5 @@ public partial class BlCattegory
 
     public string Name { get; set; } = null!;
 
-    public virtual ICollection<BlProduct> Products { get; set; } = new List<BlProduct>();
-}
+/*    public virtual ICollection<BlProduct> Products { get; set; } = new List<BlProduct>();
+*/}

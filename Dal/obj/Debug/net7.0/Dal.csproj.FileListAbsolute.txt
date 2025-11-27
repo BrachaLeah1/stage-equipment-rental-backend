@@ -26,3 +26,47 @@ D:\ProjectMain\Dal\obj\Debug\net7.0\refint\Dal.dll
 D:\ProjectMain\Dal\obj\Debug\net7.0\Dal.pdb
 D:\ProjectMain\Dal\obj\Debug\net7.0\Dal.genruntimeconfig.cache
 D:\ProjectMain\Dal\obj\Debug\net7.0\ref\Dal.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Dal\bin\Debug\net7.0\Dal.deps.json
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Dal\bin\Debug\net7.0\Dal.runtimeconfig.json
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Dal\bin\Debug\net7.0\Dal.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Dal\bin\Debug\net7.0\Dal.pdb
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Dal\obj\Debug\net7.0\Dal.csproj.AssemblyReference.cache
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Dal\obj\Debug\net7.0\Dal.GeneratedMSBuildEditorConfig.editorconfig
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Dal\obj\Debug\net7.0\Dal.AssemblyInfoInputs.cache
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Dal\obj\Debug\net7.0\Dal.AssemblyInfo.cs
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Dal\obj\Debug\net7.0\Dal.csproj.CoreCompileInputs.cache
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Dal\obj\Debug\net7.0\Dal.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Dal\obj\Debug\net7.0\refint\Dal.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Dal\obj\Debug\net7.0\Dal.pdb
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Dal\obj\Debug\net7.0\Dal.genruntimeconfig.cache
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Dal\obj\Debug\net7.0\ref\Dal.dll
+D:\חני שנה ב תכנות\'\ProjectMain\Dal\obj\Debug\net7.0\Dal.dll
+D:\חני שנה ב תכנות\'\ProjectMain\Dal\obj\Debug\net7.0\Dal.pdb
+D:\חני שנה ב תכנות\'\ProjectMain\Dal\bin\Debug\net7.0\Dal.deps.json
+D:\חני שנה ב תכנות\'\ProjectMain\Dal\bin\Debug\net7.0\Dal.runtimeconfig.json
+D:\חני שנה ב תכנות\'\ProjectMain\Dal\bin\Debug\net7.0\Dal.dll
+D:\חני שנה ב תכנות\'\ProjectMain\Dal\bin\Debug\net7.0\Dal.pdb
+D:\חני שנה ב תכנות\'\ProjectMain\Dal\obj\Debug\net7.0\Dal.csproj.AssemblyReference.cache
+D:\חני שנה ב תכנות\'\ProjectMain\Dal\obj\Debug\net7.0\Dal.GeneratedMSBuildEditorConfig.editorconfig
+D:\חני שנה ב תכנות\'\ProjectMain\Dal\obj\Debug\net7.0\Dal.AssemblyInfoInputs.cache
+D:\חני שנה ב תכנות\'\ProjectMain\Dal\obj\Debug\net7.0\Dal.AssemblyInfo.cs
+D:\חני שנה ב תכנות\'\ProjectMain\Dal\obj\Debug\net7.0\Dal.csproj.CoreCompileInputs.cache
+D:\חני שנה ב תכנות\'\ProjectMain\Dal\obj\Debug\net7.0\Dal.sourcelink.json
+D:\חני שנה ב תכנות\'\ProjectMain\Dal\obj\Debug\net7.0\refint\Dal.dll
+D:\חני שנה ב תכנות\'\ProjectMain\Dal\obj\Debug\net7.0\Dal.genruntimeconfig.cache
+D:\חני שנה ב תכנות\'\ProjectMain\Dal\obj\Debug\net7.0\ref\Dal.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Dal\bin\Debug\net7.0\Dal.deps.json
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Dal\bin\Debug\net7.0\Dal.runtimeconfig.json
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Dal\bin\Debug\net7.0\Dal.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Dal\bin\Debug\net7.0\Dal.pdb
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Dal\obj\Debug\net7.0\Dal.csproj.AssemblyReference.cache
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Dal\obj\Debug\net7.0\Dal.GeneratedMSBuildEditorConfig.editorconfig
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Dal\obj\Debug\net7.0\Dal.AssemblyInfoInputs.cache
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Dal\obj\Debug\net7.0\Dal.AssemblyInfo.cs
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Dal\obj\Debug\net7.0\Dal.csproj.CoreCompileInputs.cache
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Dal\obj\Debug\net7.0\Dal.sourcelink.json
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Dal\obj\Debug\net7.0\Dal.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Dal\obj\Debug\net7.0\refint\Dal.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Dal\obj\Debug\net7.0\Dal.pdb
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Dal\obj\Debug\net7.0\Dal.genruntimeconfig.cache
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Dal\obj\Debug\net7.0\ref\Dal.dll

@@ -31,8 +31,8 @@ public partial class dbcontext : DbContext
 
     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
 #warning To protect potentially sensitive information in your connection string, you should move it out of source code. You can avoid scaffolding the connection string by using the Name= syntax to read it from configuration - see https://go.microsoft.com/fwlink/?linkid=2131148. For more guidance on storing connection strings, see http://go.microsoft.com/fwlink/?LinkId=723263.
-        => optionsBuilder.UseSqlServer("Data Source=(LocalDB)\\MSSQLLocalDB;AttachDbFilename=D:\\ProjectMain\\Dal\\Data\\database.mdf;Integrated Security=True;Connect Timeout=30");
-
+        => optionsBuilder.UseSqlServer("Data Source=(LocalDB)\\MSSQLLocalDB;AttachDbFilename=\"D:\\חני שנה ב תכנות\\'\\PROJECTMAIN\\DAL\\DATA\\DATABASE.MDF\"; Integrated Security=True;Connect Timeout=30");
+    
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         modelBuilder.Entity<Cattegory>(entity =>
@@ -135,8 +135,7 @@ public partial class dbcontext : DbContext
 
             entity.HasOne(d => d.IdProductNavigation).WithMany(p => p.ProductsMains)
                 .HasForeignKey(d => d.IdProduct)
-                .OnDelete(DeleteBehavior.ClientSetNull)
-                .HasConstraintName("FK__productsM__IdPro__40058253");
+                .HasConstraintName("FK__productsM__IdPro__19AACF41");
 
             entity.HasOne(d => d.IdSnifNavigation).WithMany(p => p.ProductsMains)
                 .HasForeignKey(d => d.IdSnif)

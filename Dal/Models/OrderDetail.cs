@@ -11,7 +11,7 @@ public partial class OrderDetail
 
     public string? Nothing { get; set; }
 
-    public virtual Order? IdOrderNavigation { get; set; } = null!;
+    public virtual Order IdOrderNavigation { get; set; } = null!;
 
-    public virtual ProductsMain? IdProductSpecificNavigation { get; set; } = null!;
+    public virtual ProductsMain IdProductSpecificNavigation { get; set; } = null!;
 }

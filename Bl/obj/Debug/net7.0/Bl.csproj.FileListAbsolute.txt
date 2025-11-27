@@ -28,3 +28,50 @@ D:\ProjectMain\Bl\obj\Debug\net7.0\Bl.dll
 D:\ProjectMain\Bl\obj\Debug\net7.0\refint\Bl.dll
 D:\ProjectMain\Bl\obj\Debug\net7.0\Bl.pdb
 D:\ProjectMain\Bl\obj\Debug\net7.0\ref\Bl.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Bl\bin\Debug\net7.0\Bl.deps.json
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Bl\bin\Debug\net7.0\Bl.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Bl\bin\Debug\net7.0\Bl.pdb
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Bl\bin\Debug\net7.0\Dal.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Bl\bin\Debug\net7.0\Dal.pdb
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Bl\obj\Debug\net7.0\Bl.csproj.AssemblyReference.cache
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Bl\obj\Debug\net7.0\Bl.GeneratedMSBuildEditorConfig.editorconfig
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Bl\obj\Debug\net7.0\Bl.AssemblyInfoInputs.cache
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Bl\obj\Debug\net7.0\Bl.AssemblyInfo.cs
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Bl\obj\Debug\net7.0\Bl.csproj.CoreCompileInputs.cache
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Bl\obj\Debug\net7.0\Bl.csproj.CopyComplete
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Bl\obj\Debug\net7.0\Bl.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Bl\obj\Debug\net7.0\refint\Bl.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Bl\obj\Debug\net7.0\Bl.pdb
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\Bl\obj\Debug\net7.0\ref\Bl.dll
+D:\חני שנה ב תכנות\'\ProjectMain\Bl\obj\Debug\net7.0\Bl.dll
+D:\חני שנה ב תכנות\'\ProjectMain\Bl\obj\Debug\net7.0\Bl.pdb
+D:\חני שנה ב תכנות\'\ProjectMain\Bl\bin\Debug\net7.0\Bl.deps.json
+D:\חני שנה ב תכנות\'\ProjectMain\Bl\bin\Debug\net7.0\Bl.dll
+D:\חני שנה ב תכנות\'\ProjectMain\Bl\bin\Debug\net7.0\Bl.pdb
+D:\חני שנה ב תכנות\'\ProjectMain\Bl\bin\Debug\net7.0\Dal.dll
+D:\חני שנה ב תכנות\'\ProjectMain\Bl\bin\Debug\net7.0\Dal.pdb
+D:\חני שנה ב תכנות\'\ProjectMain\Bl\obj\Debug\net7.0\Bl.csproj.AssemblyReference.cache
+D:\חני שנה ב תכנות\'\ProjectMain\Bl\obj\Debug\net7.0\Bl.GeneratedMSBuildEditorConfig.editorconfig
+D:\חני שנה ב תכנות\'\ProjectMain\Bl\obj\Debug\net7.0\Bl.AssemblyInfoInputs.cache
+D:\חני שנה ב תכנות\'\ProjectMain\Bl\obj\Debug\net7.0\Bl.AssemblyInfo.cs
+D:\חני שנה ב תכנות\'\ProjectMain\Bl\obj\Debug\net7.0\Bl.csproj.CoreCompileInputs.cache
+D:\חני שנה ב תכנות\'\ProjectMain\Bl\obj\Debug\net7.0\Bl.sourcelink.json
+D:\חני שנה ב תכנות\'\ProjectMain\Bl\obj\Debug\net7.0\Bl.csproj.Up2Date
+D:\חני שנה ב תכנות\'\ProjectMain\Bl\obj\Debug\net7.0\refint\Bl.dll
+D:\חני שנה ב תכנות\'\ProjectMain\Bl\obj\Debug\net7.0\ref\Bl.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Bl\bin\Debug\net7.0\Bl.deps.json
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Bl\bin\Debug\net7.0\Bl.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Bl\bin\Debug\net7.0\Bl.pdb
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Bl\bin\Debug\net7.0\Dal.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Bl\bin\Debug\net7.0\Dal.pdb
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Bl\obj\Debug\net7.0\Bl.csproj.AssemblyReference.cache
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Bl\obj\Debug\net7.0\Bl.GeneratedMSBuildEditorConfig.editorconfig
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Bl\obj\Debug\net7.0\Bl.AssemblyInfoInputs.cache
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Bl\obj\Debug\net7.0\Bl.AssemblyInfo.cs
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Bl\obj\Debug\net7.0\Bl.csproj.CoreCompileInputs.cache
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Bl\obj\Debug\net7.0\Bl.sourcelink.json
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Bl\obj\Debug\net7.0\Bl.csproj.Up2Date
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Bl\obj\Debug\net7.0\Bl.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Bl\obj\Debug\net7.0\refint\Bl.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Bl\obj\Debug\net7.0\Bl.pdb
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Bl\obj\Debug\net7.0\ref\Bl.dll

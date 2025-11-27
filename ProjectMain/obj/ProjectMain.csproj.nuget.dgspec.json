@@ -1,42 +1,39 @@
 {
   "format": 1,
   "restore": {
-    "D:\\ProjectMain\\ProjectMain\\ProjectMain.csproj": {}
+    "D:\\chani_yaer_tow\\big_project\\‏‏ProjectMain1\\ProjectMain\\ProjectMain.csproj": {}
   },
   "projects": {
-    "D:\\ProjectMain\\Bl\\Bl.csproj": {
+    "D:\\chani_yaer_tow\\big_project\\‏‏ProjectMain1\\Bl\\Bl.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\ProjectMain\\Bl\\Bl.csproj",
+        "projectUniqueName": "D:\\chani_yaer_tow\\big_project\\‏‏ProjectMain1\\Bl\\Bl.csproj",
         "projectName": "Bl",
-        "projectPath": "D:\\ProjectMain\\Bl\\Bl.csproj",
-        "packagesPath": "C:\\Users\\angular\\.nuget\\packages\\",
-        "outputPath": "D:\\ProjectMain\\Bl\\obj\\",
+        "projectPath": "D:\\chani_yaer_tow\\big_project\\‏‏ProjectMain1\\Bl\\Bl.csproj",
+        "packagesPath": "C:\\Users\\user1\\.nuget\\packages\\",
+        "outputPath": "D:\\chani_yaer_tow\\big_project\\‏‏ProjectMain1\\Bl\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
-          "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\"
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\angular\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\user1\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Xamarin.Offline.config"
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net7.0"
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net7.0": {
             "targetAlias": "net7.0",
             "projectReferences": {
-              "D:\\ProjectMain\\Dal\\Dal.csproj": {
-                "projectPath": "D:\\ProjectMain\\Dal\\Dal.csproj"
+              "D:\\chani_yaer_tow\\big_project\\‏‏ProjectMain1\\Dal\\Dal.csproj": {
+                "projectPath": "D:\\chani_yaer_tow\\big_project\\‏‏ProjectMain1\\Dal\\Dal.csproj"
               }
             }
           }
@@ -45,7 +42,13 @@
           "warnAsError": [
             "NU1605"
           ]
-        }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net7.0": {
@@ -66,35 +69,32 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.304\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301\\RuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\ProjectMain\\Dal\\Dal.csproj": {
+    "D:\\chani_yaer_tow\\big_project\\‏‏ProjectMain1\\Dal\\Dal.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\ProjectMain\\Dal\\Dal.csproj",
+        "projectUniqueName": "D:\\chani_yaer_tow\\big_project\\‏‏ProjectMain1\\Dal\\Dal.csproj",
         "projectName": "Dal",
-        "projectPath": "D:\\ProjectMain\\Dal\\Dal.csproj",
-        "packagesPath": "C:\\Users\\angular\\.nuget\\packages\\",
-        "outputPath": "D:\\ProjectMain\\Dal\\obj\\",
+        "projectPath": "D:\\chani_yaer_tow\\big_project\\‏‏ProjectMain1\\Dal\\Dal.csproj",
+        "packagesPath": "C:\\Users\\user1\\.nuget\\packages\\",
+        "outputPath": "D:\\chani_yaer_tow\\big_project\\‏‏ProjectMain1\\Dal\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
-          "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\"
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\angular\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\user1\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Xamarin.Offline.config"
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net7.0"
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -107,7 +107,13 @@
           "warnAsError": [
             "NU1605"
           ]
-        }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net7.0": {
@@ -150,44 +156,40 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.304\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301\\RuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\ProjectMain\\ProjectMain\\ProjectMain.csproj": {
+    "D:\\chani_yaer_tow\\big_project\\‏‏ProjectMain1\\ProjectMain\\ProjectMain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\ProjectMain\\ProjectMain\\ProjectMain.csproj",
+        "projectUniqueName": "D:\\chani_yaer_tow\\big_project\\‏‏ProjectMain1\\ProjectMain\\ProjectMain.csproj",
         "projectName": "ProjectMain",
-        "projectPath": "D:\\ProjectMain\\ProjectMain\\ProjectMain.csproj",
-        "packagesPath": "C:\\Users\\angular\\.nuget\\packages\\",
-        "outputPath": "D:\\ProjectMain\\ProjectMain\\obj\\",
+        "projectPath": "D:\\chani_yaer_tow\\big_project\\‏‏ProjectMain1\\ProjectMain\\ProjectMain.csproj",
+        "packagesPath": "C:\\Users\\user1\\.nuget\\packages\\",
+        "outputPath": "D:\\chani_yaer_tow\\big_project\\‏‏ProjectMain1\\ProjectMain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
-          "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\"
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\angular\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\user1\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Xamarin.Offline.config"
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net7.0"
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
-          "C:\\Program Files\\dotnet\\sdk\\7.0.304\\Sdks\\Microsoft.NET.Sdk.Web\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net7.0": {
             "targetAlias": "net7.0",
             "projectReferences": {
-              "D:\\ProjectMain\\Bl\\Bl.csproj": {
-                "projectPath": "D:\\ProjectMain\\Bl\\Bl.csproj"
+              "D:\\chani_yaer_tow\\big_project\\‏‏ProjectMain1\\Bl\\Bl.csproj": {
+                "projectPath": "D:\\chani_yaer_tow\\big_project\\‏‏ProjectMain1\\Bl\\Bl.csproj"
               }
             }
           }
@@ -196,7 +198,13 @@
           "warnAsError": [
             "NU1605"
           ]
-        }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net7.0": {
@@ -236,7 +244,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.304\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301\\RuntimeIdentifierGraph.json"
         }
       }
     }

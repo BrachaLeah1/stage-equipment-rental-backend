@@ -158,3 +158,247 @@ D:\ProjectMain\ProjectMain\obj\Debug\net7.0\refint\ProjectMain.dll
 D:\ProjectMain\ProjectMain\obj\Debug\net7.0\ProjectMain.pdb
 D:\ProjectMain\ProjectMain\obj\Debug\net7.0\ProjectMain.genruntimeconfig.cache
 D:\ProjectMain\ProjectMain\obj\Debug\net7.0\ref\ProjectMain.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\appsettings.Development.json
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\appsettings.json
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\ProjectMain.exe
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\ProjectMain.deps.json
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\ProjectMain.runtimeconfig.json
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\ProjectMain.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\ProjectMain.pdb
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Azure.Core.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Azure.Identity.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Humanizer.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.OpenApi.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Mono.TextTemplating.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\System.CodeDom.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\System.Drawing.Common.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\System.Memory.Data.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\System.Runtime.Caching.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\System.Security.Permissions.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\System.Windows.Extensions.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Bl.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Dal.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Bl.pdb
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\bin\Debug\net7.0\Dal.pdb
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\obj\Debug\net7.0\ProjectMain.csproj.AssemblyReference.cache
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\obj\Debug\net7.0\ProjectMain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\obj\Debug\net7.0\ProjectMain.AssemblyInfoInputs.cache
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\obj\Debug\net7.0\ProjectMain.AssemblyInfo.cs
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\obj\Debug\net7.0\ProjectMain.csproj.CoreCompileInputs.cache
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\obj\Debug\net7.0\ProjectMain.MvcApplicationPartsAssemblyInfo.cs
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\obj\Debug\net7.0\ProjectMain.MvcApplicationPartsAssemblyInfo.cache
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\obj\Debug\net7.0\staticwebassets\msbuild.ProjectMain.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\obj\Debug\net7.0\staticwebassets\msbuild.build.ProjectMain.props
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.ProjectMain.props
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.ProjectMain.props
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\obj\Debug\net7.0\staticwebassets.pack.json
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\obj\Debug\net7.0\staticwebassets.build.json
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\obj\Debug\net7.0\staticwebassets.development.json
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\obj\Debug\net7.0\scopedcss\bundle\ProjectMain.styles.css
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\obj\Debug\net7.0\ProjectMain.csproj.CopyComplete
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\obj\Debug\net7.0\ProjectMain.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\obj\Debug\net7.0\refint\ProjectMain.dll
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\obj\Debug\net7.0\ProjectMain.pdb
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\obj\Debug\net7.0\ProjectMain.genruntimeconfig.cache
+D:\Bracha Leah Orlinsky\.final project\ProjectMain\ProjectMain\obj\Debug\net7.0\ref\ProjectMain.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\ProjectMain.staticwebassets.endpoints.json
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\ProjectMain.exe
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\ProjectMain.deps.json
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\ProjectMain.runtimeconfig.json
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\ProjectMain.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\ProjectMain.pdb
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Azure.Core.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Azure.Identity.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Humanizer.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.AspNetCore.OpenApi.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.OpenApi.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Mono.TextTemplating.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\System.CodeDom.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\System.Drawing.Common.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\System.Memory.Data.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\System.Runtime.Caching.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\System.Security.Permissions.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\System.Windows.Extensions.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Bl.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Dal.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Bl.pdb
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\bin\Debug\net7.0\Dal.pdb
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\obj\Debug\net7.0\ProjectMain.csproj.AssemblyReference.cache
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\obj\Debug\net7.0\rpswa.dswa.cache.json
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\obj\Debug\net7.0\ProjectMain.GeneratedMSBuildEditorConfig.editorconfig
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\obj\Debug\net7.0\ProjectMain.AssemblyInfoInputs.cache
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\obj\Debug\net7.0\ProjectMain.AssemblyInfo.cs
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\obj\Debug\net7.0\ProjectMain.csproj.CoreCompileInputs.cache
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\obj\Debug\net7.0\ProjectMain.MvcApplicationPartsAssemblyInfo.cs
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\obj\Debug\net7.0\ProjectMain.MvcApplicationPartsAssemblyInfo.cache
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\obj\Debug\net7.0\ProjectMain.sourcelink.json
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\obj\Debug\net7.0\rjimswa.dswa.cache.json
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\obj\Debug\net7.0\rjsmrazor.dswa.cache.json
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\obj\Debug\net7.0\rjsmcshtml.dswa.cache.json
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\obj\Debug\net7.0\scopedcss\bundle\ProjectMain.styles.css
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\obj\Debug\net7.0\staticwebassets.build.json
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\obj\Debug\net7.0\staticwebassets.build.json.cache
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\obj\Debug\net7.0\staticwebassets.development.json
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\obj\Debug\net7.0\staticwebassets.upToDateCheck.txt
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\obj\Debug\net7.0\ProjectM.52CDB7C6.Up2Date
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\obj\Debug\net7.0\ProjectMain.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\obj\Debug\net7.0\refint\ProjectMain.dll
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\obj\Debug\net7.0\ProjectMain.pdb
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\obj\Debug\net7.0\ProjectMain.genruntimeconfig.cache
+D:\חני שנה ב תכנות\'\ProjectMain\ProjectMain\obj\Debug\net7.0\ref\ProjectMain.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\obj\Debug\net7.0\ProjectMain.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\obj\Debug\net7.0\refint\ProjectMain.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\obj\Debug\net7.0\ProjectMain.pdb
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\ProjectMain.staticwebassets.endpoints.json
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\ProjectMain.exe
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\ProjectMain.deps.json
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\ProjectMain.runtimeconfig.json
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\ProjectMain.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\ProjectMain.pdb
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Azure.Core.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Azure.Identity.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Humanizer.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Microsoft.AspNetCore.OpenApi.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Microsoft.OpenApi.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Mono.TextTemplating.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\System.CodeDom.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\System.Drawing.Common.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\System.Memory.Data.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\System.Runtime.Caching.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\System.Security.Permissions.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\System.Windows.Extensions.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Bl.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Dal.dll
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Bl.pdb
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\bin\Debug\net7.0\Dal.pdb
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\obj\Debug\net7.0\ProjectMain.csproj.AssemblyReference.cache
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\obj\Debug\net7.0\rpswa.dswa.cache.json
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\obj\Debug\net7.0\ProjectMain.GeneratedMSBuildEditorConfig.editorconfig
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\obj\Debug\net7.0\ProjectMain.AssemblyInfoInputs.cache
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\obj\Debug\net7.0\ProjectMain.AssemblyInfo.cs
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\obj\Debug\net7.0\ProjectMain.csproj.CoreCompileInputs.cache
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\obj\Debug\net7.0\ProjectMain.MvcApplicationPartsAssemblyInfo.cs
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\obj\Debug\net7.0\ProjectMain.MvcApplicationPartsAssemblyInfo.cache
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\obj\Debug\net7.0\ProjectMain.sourcelink.json
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\obj\Debug\net7.0\rjimswa.dswa.cache.json
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\obj\Debug\net7.0\rjsmrazor.dswa.cache.json
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\obj\Debug\net7.0\rjsmcshtml.dswa.cache.json
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\obj\Debug\net7.0\scopedcss\bundle\ProjectMain.styles.css
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\obj\Debug\net7.0\staticwebassets.build.json
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\obj\Debug\net7.0\staticwebassets.build.json.cache
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\obj\Debug\net7.0\staticwebassets.development.json
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\obj\Debug\net7.0\staticwebassets.upToDateCheck.txt
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\obj\Debug\net7.0\ProjectM.52CDB7C6.Up2Date
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\obj\Debug\net7.0\ProjectMain.genruntimeconfig.cache
+D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\ProjectMain\obj\Debug\net7.0\ref\ProjectMain.dll

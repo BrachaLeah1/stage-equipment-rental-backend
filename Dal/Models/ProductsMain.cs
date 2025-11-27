@@ -19,7 +19,7 @@ public partial class ProductsMain
 
     public bool? CanBeUsed { get; set; }
 
-    public virtual Product IdProductNavigation { get; set; } = null!;
+    public virtual Product? IdProductNavigation { get; set; }
 
     public virtual Snif IdSnifNavigation { get; set; } = null!;
 

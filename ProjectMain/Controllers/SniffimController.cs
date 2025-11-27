@@ -3,39 +3,62 @@ using BL.Models;
 using BL.Api;
 using Bl.Api;
 using Dal.Models;
+using System;
+using System.Collections.Generic;
 
 namespace ProjectMain.Controllers
 {
-   
     [ApiController]
     [Route("api/[controller]")]
     public class SniffimController : ControllerBase
     {
-        IBlSniffim  sniffim;
+        private readonly IBlSniffim sniffim;
+
         public SniffimController(Ibl manager)
         {
             sniffim = manager.Sniffim;
         }
-        
+
         [HttpGet("getAll")]
-        public List<BlSniffim> Get()
+        public IActionResult Get()
         {
-            return sniffim.Get(); 
-        }
-        [HttpPut("Update")]
-        public IActionResult UpDate(BlSniffim o)
-        {
-            sniffim.Update(o);
-         return  Ok(sniffim.Get());
+            try
+            {
+                List<BlSniffim> sniffimList = sniffim.Get();
+                return Ok(sniffimList);
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, $"Internal server error: {ex.Message}");
+            }
         }
 
+        [HttpPut("Update")]
+        public IActionResult Update(BlSniffim o)
+        {
+            try
+            {
+                sniffim.Update(o);
+                return Ok(sniffim.Get());
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, $"Internal server error: {ex.Message}");
+            }
+        }
 
         [HttpPost("Add")]
         public IActionResult Create(BlSniffim o)
         {
-            sniffim.Create(o);
-            return Ok(sniffim.Get());
+            try
+            {
+                sniffim.Create(o);
+                return Ok(sniffim.Get());
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, $"Internal server error: {ex.Message}");
+            }
         }
-
     }
 }
