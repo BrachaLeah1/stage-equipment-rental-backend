@@ -75,3 +75,19 @@ D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Bl\obj\Debug\net7.
 D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Bl\obj\Debug\net7.0\refint\Bl.dll
 D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Bl\obj\Debug\net7.0\Bl.pdb
 D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Bl\obj\Debug\net7.0\ref\Bl.dll
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Bl\bin\Debug\net7.0\Bl.deps.json
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Bl\bin\Debug\net7.0\Bl.dll
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Bl\bin\Debug\net7.0\Bl.pdb
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Bl\bin\Debug\net7.0\Dal.dll
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Bl\bin\Debug\net7.0\Dal.pdb
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Bl\obj\Debug\net7.0\Bl.csproj.AssemblyReference.cache
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Bl\obj\Debug\net7.0\Bl.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Bl\obj\Debug\net7.0\Bl.AssemblyInfoInputs.cache
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Bl\obj\Debug\net7.0\Bl.AssemblyInfo.cs
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Bl\obj\Debug\net7.0\Bl.csproj.CoreCompileInputs.cache
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Bl\obj\Debug\net7.0\Bl.sourcelink.json
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Bl\obj\Debug\net7.0\Bl.csproj.Up2Date
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Bl\obj\Debug\net7.0\Bl.dll
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Bl\obj\Debug\net7.0\refint\Bl.dll
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Bl\obj\Debug\net7.0\Bl.pdb
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Bl\obj\Debug\net7.0\ref\Bl.dll

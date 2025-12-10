@@ -70,3 +70,18 @@ D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Dal\obj\Debug\net7
 D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Dal\obj\Debug\net7.0\Dal.pdb
 D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Dal\obj\Debug\net7.0\Dal.genruntimeconfig.cache
 D:\חני שנה ב תכנות\'\‏‏ProjectMain - עותק\Dal\obj\Debug\net7.0\ref\Dal.dll
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Dal\bin\Debug\net7.0\Dal.deps.json
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Dal\bin\Debug\net7.0\Dal.runtimeconfig.json
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Dal\bin\Debug\net7.0\Dal.dll
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Dal\bin\Debug\net7.0\Dal.pdb
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Dal\obj\Debug\net7.0\Dal.csproj.AssemblyReference.cache
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Dal\obj\Debug\net7.0\Dal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Dal\obj\Debug\net7.0\Dal.AssemblyInfoInputs.cache
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Dal\obj\Debug\net7.0\Dal.AssemblyInfo.cs
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Dal\obj\Debug\net7.0\Dal.csproj.CoreCompileInputs.cache
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Dal\obj\Debug\net7.0\Dal.sourcelink.json
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Dal\obj\Debug\net7.0\Dal.dll
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Dal\obj\Debug\net7.0\refint\Dal.dll
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Dal\obj\Debug\net7.0\Dal.pdb
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Dal\obj\Debug\net7.0\Dal.genruntimeconfig.cache
+C:\Users\win\Desktop\stage-rental\stage-equipment-rental-system\Dal\obj\Debug\net7.0\ref\Dal.dll
